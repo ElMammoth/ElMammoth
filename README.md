@@ -21,7 +21,7 @@ Languages: FR (native) · EN (fluent) · DE (beginner)
 
 ### Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/métivier--robcis-cyprien/) · [Instagram](https://www.instagram.com/cypwithacamera/)
+[LinkedIn](https://www.linkedin.com/in/métivier--robcis-cyprien/) · [Instagram](https://www.instagram.com/cypinswitzerland/)
 
 [Download my resume](https://github.com/user-attachments/files/33161536/cyprien_metivier--robcis_resume.pdf) · [Read my memoir](memoir.pdf)
 
